@@ -1,130 +1,184 @@
 # Hi, I'm Pravallika 👋
 
-🎓 B.Tech Computer Science Engineering Student  
-💻 Aspiring Software Developer  
-🌱 Passionate about Problem Solving, Full-Stack Development and Cloud Technologies
+### 🎓 B.Tech Computer Science Engineering Student | Aspiring Software Engineer
+
+💻 Passionate about Software Development and Problem Solving  
+🌱 Exploring Full-Stack Development, Backend Engineering and Cloud Technologies
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Currently pursuing B.Tech in Computer Science Engineering at KL University
-- 💡 Interested in Software Development and Problem Solving
-- 🧠 Currently strengthening my Data Structures & Algorithms skills
-- 🌐 Building projects using React, Spring Boot and modern web technologies
-- ☁️ Exploring Cloud and DevOps technologies
-- 🚀 Preparing for software engineering placements
+- 🎓 Pursuing B.Tech in Computer Science Engineering at **KL University**.
+- 💡 Interested in Software Development, Data Structures and Problem Solving.
+- 🧠 Continuously strengthening my Data Structures & Algorithms skills.
+- 🌐 Developing applications using React, Java and Spring Boot.
+- ☁️ Exploring Cloud Computing, AWS and DevOps technologies.
+- 🚀 Preparing for Software Engineering internships and placement opportunities.
+- 🤝 Interested in collaborating on innovative projects and contributing to open source.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-- Java
-- Python
-- C
+**Programming Languages**
 
-### Frontend Development
-- HTML
-- CSS
-- JavaScript
-- React
+Java | Python | C | SQL
 
-### Backend Development
-- Java
-- Spring Boot
-- REST APIs
+**Frontend Development**
 
-### Databases
-- MySQL
-- PostgreSQL
+HTML5 | CSS3 | JavaScript | React.js
 
-### Cloud & DevOps
-- AWS
-- Git
-- GitHub
-- Docker
+**Backend Development**
 
-### Tools
-- VS Code
-- Eclipse
-- PyCharm
+Java | Spring Boot | REST APIs | Spring Security
+
+**Databases**
+
+MySQL | PostgreSQL
+
+**Cloud & DevOps**
+
+AWS | Docker | Git | GitHub
+
+**Development Tools**
+
+VS Code | Eclipse | Spring Tool Suite | PyCharm | Postman
 
 ---
 
-## 🧠 Problem Solving & DSA
+## 🧠 Problem Solving & Data Structures
 
-Currently working on building strong problem-solving skills through:
+I am consistently working on improving my programming logic, analytical thinking and problem-solving abilities.
 
-- Arrays
-- Strings
-- Searching
-- Sorting
+**Currently Practicing:**
+
+- Arrays and Strings
+- Searching and Sorting
 - Hashing
 - Two Pointers
 - Sliding Window
 - Recursion
 - Linked Lists
-- Stack & Queue
+- Stacks and Queues
 
-📌 Practicing regularly on:
+**Coding Platforms:**
 
 - LeetCode
 - CodeChef
 
+---
+
 ## 🚀 Featured Projects
 
-### Food Waste Reduction Platform
+### 1. Food Waste Reduction Platform
 
-A web-based platform designed to reduce food wastage by connecting food donors with NGOs and helping distribute surplus food to people in need.
+A web-based platform designed to minimize food wastage by connecting food donors with NGOs, enabling efficient surplus food distribution to people in need.
 
-**Technologies:** React, Spring Boot, MySQL
+**Technologies:** React.js | Java | Spring Boot | MySQL
 
-### AI Personalized Learning Platform
+**Key Focus:**
+- Connecting food donors and NGOs.
+- Managing surplus food information.
+- Supporting efficient food donation workflows.
 
-An intelligent learning platform designed to personalize student learning experiences, analyze performance and identify learning weaknesses.
+### 2. AI Personalized Learning Platform
 
-**Technologies:** React, Python, AI/ML
+An intelligent learning platform designed to personalize student learning experiences, analyze academic performance and identify individual learning weaknesses.
 
-### Web-Based Educational Library
+**Technologies:** React.js | Python | AI/ML
 
-A web application that provides students with easy access to educational resources and learning materials.
+**Key Focus:**
+- Personalized learning experiences.
+- Student performance analysis.
+- Identifying learning gaps and weaknesses.
 
-**Technologies:** HTML, CSS, JavaScript
+### 3. Web-Based Educational Library
+
+A web application developed to provide students with convenient access to educational resources and learning materials.
+
+**Technologies:** HTML | CSS | JavaScript
+
+**Key Focus:**
+- Organizing educational resources.
+- User-friendly interface.
+- Simplifying access to learning materials.
 
 ---
 
-## 📚 Certifications & Learning
+## 📚 Certifications & Achievements
 
-- AWS Certified Cloud Practitioner
-- Oracle Cloud Infrastructure AI Foundations Associate
-- Scrum Fundamentals Certified (SFC)
+- 🏆 AWS Certified Cloud Practitioner
+- 🏆 Oracle Cloud Infrastructure AI Foundations Associate
+- 🏆 Scrum Fundamentals Certified (SFC)
 
 ---
 
-## 📈 Current Goals
+## 📈 Currently Learning
 
-- 💻 Strengthen Data Structures & Algorithms
-- 🧩 Improve problem-solving and logical thinking
-- 🚀 Build production-quality full-stack projects
-- ☁️ Improve Cloud and DevOps knowledge
-- 🎯 Prepare for software engineering placements
-- 🤝 Contribute to open-source projects
+- Data Structures & Algorithms
+- Advanced Java and Spring Boot
+- Backend Development
+- REST API Design
+- Cloud Computing with AWS
+- Docker and CI/CD
+- System Design Fundamentals
+
+---
+
+## 🎯 Career Goals
+
+- 💻 Strengthen software engineering fundamentals.
+- 🧩 Improve problem-solving and logical thinking.
+- 🚀 Develop scalable, production-quality full-stack applications.
+- ☁️ Gain practical experience in Cloud and DevOps.
+- 🎯 Secure a Software Engineering internship.
+- 🤝 Contribute to open-source projects and collaborate with developers.
 
 ---
 
 ## 🔗 Coding Profiles
 
-- 💻 [LeetCode](https://leetcode.com/u/kl2400032212/)
-- 🏆 [CodeChef](https://www.codechef.com/users/kl2400032212)
+<div align="left">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kl2400032212/)
+
+[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/kl2400032212)
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=2400032212&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2400032212&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/pravallika-y-608659368/)
-- 🐙 [GitHub](https://github.com/2400032212)
+I'm always excited to connect with developers, students and technology enthusiasts, share knowledge and explore opportunities to collaborate.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pravallika-y-608659368/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2400032212)
+
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+### 💡 Learn | Build | Innovate | Grow
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
