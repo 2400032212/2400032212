@@ -21,21 +21,27 @@
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+!Python
+!Java
+!C
+!JavaScript
 
-Java | Python | C | SQL
+### Frontend
 
-**Frontend Development**
+!React
+!HTML5
+!CSS3
+!Tailwind CSS
 
-HTML5 | CSS3 | JavaScript | React.js
+### Backend
 
-**Backend Development**
+!Spring Boot
+!REST API
 
-Java | Spring Boot | REST APIs | Spring Security
+### Databases
 
-**Databases**
-
-MySQL | PostgreSQL
+!MySQL
+!PostgreSQL
 
 **Cloud & DevOps**
 
